@@ -7,7 +7,7 @@ It helps business leaders track revenue, profit, orders and sales performance
 across countries, regions, channels and months.
 
 ## Dashboard Preview
-![Dashboard Preview](images/dashboard-preview.png)
+[Dashboard Preview](images/dashboard-preview.png)
 
 ## Objectives
 - Track overall sales and profitability at a glance
