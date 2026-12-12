@@ -60,5 +60,4 @@ across countries, regions, channels and months.
 
 ## Author
 Ananta Singh Baghel
-LinkedIn: www.linkedin.com/in/
-ananta-singh-baghel-575821452
+LinkedIn: [ https://lnkd.in/p/dTiSTt76 ]
